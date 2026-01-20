@@ -11,7 +11,8 @@ echo "Copying plugin to $TARGET_DIR..."
 mkdir -p "$TARGET_DIR"
 
 # Copy files
-cp main.js "$TARGET_DIR/"
+# main.js is now in dist/
+cp dist/main.js "$TARGET_DIR/"
 cp manifest.json "$TARGET_DIR/"
 cp styles.css "$TARGET_DIR/"
 
