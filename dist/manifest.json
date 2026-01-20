@@ -1,0 +1,9 @@
+{
+	"id": "simple-image-tools",
+	"name": "Simple Image Tools",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Simple tools for resizing, aligning, and adding borders to images.",
+	"author": "maxfridbe",
+	"isDesktopOnly": false
+}

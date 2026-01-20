@@ -1,0 +1,153 @@
+/* styles.css */
+.image-resizer-handle {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 6px;
+    padding: 4px;
+    display: flex;
+    gap: 4px;
+    z-index: 1000;
+    pointer-events: auto;
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.image-resizer-handle.visible {
+    opacity: 1;
+}
+
+.image-resizer-btn {
+    background: transparent;
+    border: none;
+    color: #cccccc;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: background-color 0.1s;
+}
+
+.image-resizer-btn:hover, .image-resizer-btn.active {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: white;
+}
+
+.image-resizer-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Submenus */
+.image-resizer-submenu {
+    position: absolute;
+    top: 100%; /* Below the button */
+    left: 0;
+    margin-top: 6px;
+    background-color: rgba(20, 20, 20, 0.95);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 6px;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 120px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    backdrop-filter: blur(5px);
+}
+
+.submenu-row {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.submenu-item {
+    padding: 6px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #ddd;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background-color 0.1s;
+    background: transparent;
+    border: none;
+    width: 100%;
+    text-align: left;
+}
+
+.submenu-item:hover {
+    background-color: rgba(255,255,255,0.1);
+    color: white;
+}
+
+.submenu-divider {
+    height: 1px;
+    background-color: rgba(255,255,255,0.1);
+    margin: 2px 0;
+}
+
+/* Color Swatches */
+.color-swatches-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    padding: 4px;
+}
+
+.color-swatch {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid rgba(255,255,255,0.2);
+    transition: transform 0.1s, border-color 0.1s;
+}
+
+.color-swatch:hover {
+    transform: scale(1.1);
+    border-color: white;
+}
+
+/* Image Alignment Styles */
+img[alt*="center"] {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+img[alt*="right"] {
+    float: right;
+    clear: right;
+    margin-left: 1rem;
+    margin-bottom: 2px;
+    margin-top: 2px;
+}
+
+/* Border Styles */
+/* Default border */
+img[alt*="border"] {
+    border: 3px solid; 
+    border-color: var(--text-normal);
+}
+
+/* Border Widths */
+img[alt*="bw-thin"] { border-width: 1px !important; }
+img[alt*="bw-medium"] { border-width: 3px !important; }
+img[alt*="bw-thick"] { border-width: 6px !important; }
+
+/* Border Colors */
+img[alt*="b-black"] { border-color: black !important; }
+img[alt*="b-white"] { border-color: white !important; }
+img[alt*="b-red"] { border-color: #e93147 !important; }
+img[alt*="b-green"] { border-color: #08b94e !important; }
+img[alt*="b-blue"] { border-color: #086ddd !important; }
+img[alt*="b-yellow"] { border-color: #ec7500 !important; }
+img[alt*="b-purple"] { border-color: #7d53de !important; }
+img[alt*="b-orange"] { border-color: #ff9f1c !important; }

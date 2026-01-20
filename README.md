@@ -23,9 +23,8 @@ A simple yet powerful Obsidian plugin that adds a floating toolbar to images, al
 
 ## Installation
 
-1.  Clone this repository into your vault's `.obsidian/plugins/` directory.
-2.  Run `npm install` and `npm run build`.
-    *   The compiled plugin code will be output to the `dist/` folder.
+1.  Download the repository.
+2.  Copy the `main.js`, `manifest.json`, and `styles.css` files from the `dist` folder into your vault's `.obsidian/plugins/simple-image-tools/` directory.
 3.  Enable "Simple Image Tools" in Obsidian Settings > Community Plugins.
 
 ## Development
